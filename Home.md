@@ -17,13 +17,13 @@ Once you feel like you've found something worth contributing, simply make a chan
 Not familiar with Github Markdown syntax? Learn more [here](https://help.github.com/articles/about-github-wikis/), and [here](https://help.github.com/articles/github-flavored-markdown/)
 
 ## Top Resources
-TODO: Organize this differently
-
-TODO: Have more resources
-
 * [[Makefiles|Makefiles]]
 * [[Debugging|Debugging]]
 * [[Source Control|Source Control]]
 * [[Writing Maintainable Code|Writing Maintainable Code]]
 * [[Developing for Mobile|Developing for Mobile]]
 * [[Developing for Web|Developing for Web]]
+
+TODO: Organize this differently
+
+TODO: Have more resources
