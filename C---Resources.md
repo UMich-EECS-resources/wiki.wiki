@@ -6,6 +6,11 @@ A place for resources that relate more to C++ than any other, more specific, top
     The industry standard. Useful for beginners but it's also more precise as a reference to the C++ standard than the alternatives.
 * [cplusplus.com](http://cplusplus.com)
 
+### EECS 381
+EECS 381 has some of the best resources ever created for C++
+* [EECS 381's Handouts](http://www.umich.edu/~eecs381/handouts/handouts.html)
+* [EECS 381's Lecture Notes](http://www.umich.edu/~eecs381/lecture/notes.html)
+
 ### Understanding C++
 * [Herb Sutter's "Guru of the Week" blog](http://herbsutter.com/gotw/) - best practices in C++
 
