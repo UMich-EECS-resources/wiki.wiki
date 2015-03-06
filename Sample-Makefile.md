@@ -1,4 +1,4 @@
-How to look at this file:
+### How to look at this file
 
 1. See the [[Makefiles|Makefiles]] wiki page for a list of Makefile tutorials
 2. If some of it appears to be black magic, that's probably fine. The only part you *need* to understand is how and when to add new Makefile rules like the `foo.o` one. See the inline comment for a brief explanation.
