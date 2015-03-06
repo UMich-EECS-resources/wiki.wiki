@@ -33,3 +33,4 @@ clean:
 
 ### Sample Makefiles
 * [[Starter Makefile|Sample Makefile]]
+* [[Starter Makefile for Non class Purposes|Starter Makefile for Non class Purposes]]
