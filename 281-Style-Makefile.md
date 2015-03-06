@@ -3,7 +3,7 @@
 1. See the Makefiles wiki page for a list of Makefile tutorials
 2. If some of it appears to be black magic, that's probably fine. The only part you need to understand is how and when to add new Makefile rules like the foo.o one. See the inline comment for a brief explanation.
 
-Have questions? Ask in the [UMich CSE Group](https://fb.facebook.com/groups/343020979078852/), or better still, your class' Piazza.
+Have questions? Ask in the [UMich CSE Group](https://fb.facebook.com/groups/343020979078852/) or, better still, your class' Piazza.
 
 ### The Makefile
 
