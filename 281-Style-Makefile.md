@@ -31,7 +31,8 @@ all: $(COMPILED_OBJECTS)
     $(CXX) $(CXXFLAGS) $(COMPILED_OBJECTS) -o $(EXECUTABLE)
     @echo -e '\033[0;32m==========Successfully finished build==========\033[0m'
 
-# This is an example of how to utilize the pattern matching rule below. Note how a literal compilation line is unnecessary
+# This is an example of how to utilize the pattern matching rule below. 
+# Note how a literal compilation line is unnecessary.
 foo.o: foo.h foo.cpp bar.h
 
 # The default rule for creating object files
