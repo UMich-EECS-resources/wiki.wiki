@@ -1,5 +1,4 @@
-# Resource Ideas
- This is a place to list resources you would like to see collected on the wiki
+This is a place to list resources you would like to see collected on the wiki
 
 
 * A tutorial on basic linux skills, shells, unix tools. Include [this](https://www.facebook.com/groups/343020979078852/permalink/750158015031811/).
