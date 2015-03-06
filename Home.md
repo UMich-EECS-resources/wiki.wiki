@@ -9,7 +9,7 @@ We need two things really badly right now
 1) To collect and maintain lists of material that already exists that is highly relevant for students at UMich
 2) To author new material of high quality to fill in any gaps
 
-Here's a [list of things we would like to have](https://github.com/UMich-EECS-caretakers/wiki/wiki/Resource-Ideas).
+Here's a [[list of things we would like to have|Resource Ideas]].
 
 Once you feel like you've found something worth contributing, simply make a change to the wiki. A small group of individuals will be curating the wiki and inspecting changes for quality. At the end of the day, we're counting on *you* to make this work.
 
