@@ -19,6 +19,7 @@ EECS 381 has some of the best resources ever created for C++
 
     The flagship website for C++. Home to high quality blog articles and C++ news.
 * [CppCon Tech Talks](https://www.youtube.com/user/CppCon/videos?sort=p&view=0&flow=grid)
+* [Working Draft of the C++ Standard](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4296.pdf)
 * [The WG21 ISO group's website](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/)
 
     Reading C++ language proposals can be fun
