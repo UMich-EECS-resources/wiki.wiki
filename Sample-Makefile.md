@@ -13,7 +13,12 @@ PATH := /usr/um/gcc-4.8.2/bin:$(PATH)
 LD_LIBRARY_PATH := /usr/um/gcc-4.8.2/lib64
 LD_RUN_PATH := /usr/um/gcc-4.8.2/lib64
 
-CXX              = g++
+# CXX              = g++
+# As a rule *DO NOT* define the complier unless you need to.
+# Make will automatically choose the correct compiler for your system.
+# The full list of "implicit variables" is here:
+#    http://www.gnu.org/software/make/manual/make.html#Implicit-Variables
+
 CPP_FILES        = $(wildcard *.cpp)
 COMPILED_OBJECTS = $(CPP_FILES:%.cpp=%.o)
 EXECUTABLE       = exe
@@ -37,9 +42,15 @@ all: $(COMPILED_OBJECTS)
 foo.o: foo.h foo.cpp bar.h
 	$(CXX) $(CXXFLAGS) -c foo.cpp
 
-# The default "fall-back" rule
-%.o:
-	$(CXX) $(CXXFLAGS) -c $*.cpp
+# Similarly, you should not re-define default rules, they are built in to make, and
+# you are likely to get them wrong, which can interfere with other tools that use
+# make (as motivation, the previous example in this very example had CXXFLAGS, but
+# not CPPFLAGS, but different tools will use both variables).
+# For example, to make object files, make includes the rule:
+# %.o:  %.cc [also %.cpp]
+# 	$(CXX) $(CPPFLAGS) $(CXXFLAGS) -c $<
+# For the full list of "implicit rules", see:
+#    https://www.gnu.org/software/make/manual/html_node/Catalogue-of-Rules.html#Catalogue-of-Rules
 
 clean:
 	rm -f $(COMPILED_OBJECTS) $(EXECUTABLE) $(SUBMIT_FILE)
