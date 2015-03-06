@@ -1,4 +1,4 @@
-For your classes there are some restrictions on what you are allowed to put in your Makefile. The autograder for 281, for instance, will not allow built-in rules. That said, the idiomatic and "right" way to do things can sometimes differ, but requires a more extensive understanding of the tool, which is why 281 imposed those limitations.
+For your classes there are some restrictions on what you are allowed to put in your Makefile. The autograder for 281, for instance, will not allow built-in rules. That said, the idiomatic and "right" way to do things can sometimes differ, but requires a more extensive understanding of the tool, which is why 281 imposed those limitations. Once you understand the fundamentals of how Makefiles work, there's absolutely no reason not to let make do some of the work for you :).
 
 This page covers idiomatic Makefile usage, as opposed to Makefiles for UMich classes.
 
