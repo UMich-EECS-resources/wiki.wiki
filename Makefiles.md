@@ -12,3 +12,4 @@ See: [[Makefiles Outside of Classes|Makefiles Outside of Classes (Makefile Idiom
 ### Sample Makefiles
 * [[Starter Makefile|Sample Makefile]]
 * [[Starter Makefile for Non class Purposes|Starter Makefile for Non class Purposes]]
+* [[281-Style Makefile|281-Style Makefile]]
