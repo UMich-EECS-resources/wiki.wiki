@@ -9,3 +9,5 @@ This is a place to list resources you would like to see collected on the wiki
 * Highly relevant parts of the STL broken down by what courses you're taking
 * A tutorial on move semantics at the 281 level (NOT a full explanation)
 * Resources providing a basic understanding of cache effects at the 281 level
+* Resources for interview prep
+* Resources for getting code reviews within the bounds of the honor code
