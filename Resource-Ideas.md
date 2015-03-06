@@ -8,3 +8,4 @@ This is a place to list resources you would like to see collected on the wiki
 * Information on how to write high quality tests -- I will work on this (Mark Isaacson)
 * Highly relevant parts of the STL broken down by what courses you're taking
 * A tutorial on move semantics at the 281 level (NOT a full explanation)
+* Resources providing a basic understanding of cache effects at the 281 level
