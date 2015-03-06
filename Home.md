@@ -11,7 +11,9 @@ We need two things really badly right now
 
 Here's a [[list of things we would like to have|Resource Ideas]].
 
-Once you feel like you've found something worth contributing, simply make a change to the wiki. A small group of individuals will be curating the wiki and inspecting changes for quality. At the end of the day, we're counting on *you* to make this work. Not familiar with Github Markdown syntax? Learn here: [Github Markdown](https://help.github.com/articles/about-github-wikis/)
+Once you feel like you've found something worth contributing, simply make a change to the wiki. A small group of individuals will be curating the wiki and inspecting changes for quality. At the end of the day, we're counting on *you* to make this work.
+
+Not familiar with Github Markdown syntax? Learn here: [Github Markdown](https://help.github.com/articles/about-github-wikis/)
 
 ## Top Resources:
 TODO: Organize this differently
