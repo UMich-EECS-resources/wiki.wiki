@@ -6,8 +6,9 @@ To foster a community dedicated to collaborate on making our collective knowledg
 
 ## How to help:
 We need two things really badly right now
-1) To collect and maintain lists of material that already exists that is highly relevant for students at UMich
-2) To author new material of high quality to fill in any gaps
+
+1. To collect and maintain lists of material that already exists that is highly relevant for students at UMich
+2. To author new material of high quality to fill in any gaps
 
 Here's a [[list of things we would like to have|Resource Ideas]].
 
