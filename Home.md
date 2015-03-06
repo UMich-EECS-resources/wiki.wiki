@@ -2,7 +2,9 @@
 We are not affiliated with University of Michigan in any official capacity. This space was created for students, by students, out of [need](https://fb.facebook.com/groups/343020979078852/permalink/812677672113178/).
 
 ## Mission
-To foster a community dedicated to collaborate on making our collective knowledge highly available at precisely the moment when you need it most. We will aim to both reinforce class material and fill in the gaps.
+To foster a community dedicated to collaborate on making our collective knowledge highly available at precisely the moment when you need it most.
+
+We will aim to both reinforce class material and fill in the gaps.
 
 ## How to help
 We need two things really badly right now
