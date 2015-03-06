@@ -21,7 +21,7 @@ Not familiar with Github Markdown syntax? Learn more [here](https://help.github.
 * [[Debugging|Debugging]]
 * [[Source Control|Source Control]]
 * [[Writing Maintainable Code|Writing Maintainable Code]]
-* [[C++ Resources|C++ Resources]]
+* [[C++ Resources|Cpp Resources]]
 * [[Developing for Mobile|Developing for Mobile]]
 * [[Developing for Web|Developing for Web]]
 
