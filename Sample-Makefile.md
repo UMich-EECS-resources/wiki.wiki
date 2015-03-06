@@ -5,6 +5,8 @@
 
 Have questions? Ask in the [UMich CSE Group](https://fb.facebook.com/groups/343020979078852/), or better still, your class' Piazza.
 
+### The Makefile
+
 ```Makefile
 # Switches to a modern C++ compiler on CAEN
 PATH := /usr/um/gcc-4.8.2/bin:$(PATH)
