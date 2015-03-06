@@ -13,7 +13,11 @@ GDB can also be useful. Valgrind is a fantastic first step because it tells you 
 
 ### If the program never stops
 
-This is where GDB shines. Run it with `gdb --ex run --args ./myProgram myFirstArg mySecondArg`. When the program appears to "infinite loop", hit control-C, then type `backtrace` to see where you are in the code. You can run other GDB commands like normal.
+This is where GDB shines. Run it with:
+
+`gdb --ex run --args ./myProgram myFirstArg mySecondArg`
+
+When the program appears to "infinite loop", hit control-C, then type `backtrace` to see where you are in the code. You can run other GDB commands like normal.
 
 ### For incorrect output
 
