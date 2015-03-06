@@ -5,6 +5,6 @@ This is a place to list resources you would like to see collected on the wiki
 * A tutorial on Makefiles
 * A tutorial on GDB (that steers people towards Valgrind unless they're in 482)
 * A tutorial on source control
-* A survey of how to write high quality tests
+* Information on how to write high quality tests
 * Highly relevant parts of the STL broken down by what courses you're taking
 * A tutorial on move semantics at the 281 level (NOT a full explanation)
