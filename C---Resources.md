@@ -1,0 +1,19 @@
+A place for resources that relate more to C++ than any other, more specific, topic category.
+
+### Language Reference
+* [cppreference.com](http://cppreference.com)
+
+    The industry standard. Useful for beginners but it's also more precise as a reference to the C++ standard than the alternatives.
+* [cplusplus.com](http://cplusplus.com)
+
+### Understanding C++
+* [Herb Sutter's "Guru of the Week" blog](http://herbsutter.com/gotw/) - best practices in C++
+
+### Official C++
+* [isocpp.org](http://isocpp.org)
+
+    The flagship website for C++. Home to high quality blog articles and C++ news.
+* [CppCon Tech Talks](https://www.youtube.com/user/CppCon/videos?sort=p&view=0&flow=grid)
+* [The WG21 ISO group's website](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/)
+
+    Reading C++ language proposals can be fun
