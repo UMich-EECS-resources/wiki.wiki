@@ -7,6 +7,6 @@ Git is the most commonly used source control system at UMich (and required in cl
 ### Tutorials:
 * [482's git tutorial](http://web.eecs.umich.edu/~pmchen/eecs482/git-tutorial/)
 
-### Michigan Hackers tech talks on using git:
+### Michigan Hackers tech talks:
 * [Introduction to Git](https://www.youtube.com/watch?v=clsnIPDlMrw)
 * [Collaborating with Git and Github](https://www.youtube.com/watch?v=mBQi8HFRu9M)
