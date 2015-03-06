@@ -11,3 +11,4 @@ This is a place to list resources you would like to see collected on the wiki
 * Resources providing a basic understanding of cache effects at the 281 level
 * Resources for interview prep -- I am writing a rought draft post (Vishaal Kalwani)
 * Resources for getting code reviews within the bounds of the honor code
+* How to solve your own problems/find information
