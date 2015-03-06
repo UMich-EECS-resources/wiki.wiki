@@ -7,7 +7,7 @@ This page shall serve as a place to find resources on writing Makefiles
 
 ### Makefile idioms
 
-See: [[Makefiles Outside of Classes|Makefiles Outside of Classes]]
+See: [[Makefiles Outside of Classes|Makefiles Outside of Classes (Makefile Idioms)]]
 
 ### Sample Makefiles
 * [[Starter Makefile|Sample Makefile]]
