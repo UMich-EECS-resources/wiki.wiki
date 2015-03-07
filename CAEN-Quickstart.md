@@ -68,25 +68,28 @@ CAEN Redhat Linux should already have git installed, so all you have to do is se
 ## Creating a repository for your project
 First, create a blank repository on GitHub for us to push our code to later.
 
-Using a web browser, log into your GitHub account:
-1. In the top right of the page, you should see a "Create New.." plus-sign. Choose "New repository"
-2. Give it a name (e.g. eecs281.project1) and be sure to select **Private**
-3. Do not add any other options for now
-4. Click "Create repository"
+Using a web browser, log into your GitHub account:  
+1. In the top right of the page, you should see a "Create New.." plus-sign. Choose "New repository"  
+2. Give it a name (e.g. eecs281.project1) and be sure to select **Private**  
+3. Do not add any other options for now  
+4. Click "Create repository"  
 
 This should result in an empty repository on GitHub. The resulting webpage will have instructions for creating a blank repository on your local machine. A summary is below.  
+
 Navigate to the directory of your project. For example, `~\EECS_280\project1\`. Then use the following commands:
+
     git init
     git remote add origin git@github.com:your_GitHub_account_name/eecs280.project1.git
 
 Now that you have created a repo on your machine and hooked it up to git, you will need to "push" your source files to GitHub. For example, if "main.cpp" is a source file in your project:  
+
     git add main.cpp
     git commit -am "Initial commit"
     git push -u origin master
 
 Now git is setup to track main.cpp. The "commit" command takes in a string message, allowing you to log your progress. The "push" command syncs the remote (GitHub.com) with the local repository. The "-u" should only be used for the first push you make.
 
-If you have a preexisting project and would like to add all of its files to the repository, instead of `git add main.cpp' you can type 'git add .`
+If you have a preexisting project and would like to add all of its files to the repository, instead of `git add main.cpp` you can type `git add .`
 
 
 
