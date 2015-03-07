@@ -49,7 +49,7 @@ Enter git. Git is a "revision control system", and is extraordinarily powerful. 
 
 Advantages to using git:
 * Convenience - A simple "push" and "pull" is all it takes to transfer all the relevant files for an entire project
-* Code duplication - The workflow suggested in this tutorial will have our code duplicated in 3 places: your local machine, GitHub, and UM CAEN. This basically guarantees that you will have a backup of your code.
+* Code duplication - The workflow suggested in this tutorial will have our code duplicated in 3 places: your local machine, GitHub, and UM CAEN. This basically guarantees that you will always have a backup of your code.
 * Organization - Even without using git's advanced features, you can annotate changes to your code with simple "commits"
 
 ## Getting a Github Account
