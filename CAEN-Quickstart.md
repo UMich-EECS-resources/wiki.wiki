@@ -63,3 +63,16 @@ So, we need a private repository on GitHub to place our code in. But those aren'
 First of all, you will need to have git installed on your local machine. It is available as one of the packages for Cygwin, and can also be installed for Mac or Linux.
 
 Git transfers information to remote machines via SSH, so you will need to create an SSH key for authentication, and tell GitHub about it to create a trusted line of communication. You can do this by following the [tutorial](https://help.github.com/articles/generating-ssh-keys/) on GitHub.
+## Connecting CAEN to GitHub
+CAEN Redhat Linux should already have git installed, so all you have to do is set up the ssh key with GitHub. You can follow the same exact steps as for the local machine setup.
+## Creating a repository for your project
+First, create a blank repository on GitHub for us to push our code to later.
+
+Using a web browser, log into your GitHub account:
+1. In the top right of the page, you should see a "Create New.." plus-sign. Choose "New repository"
+2. Give it a name (e.g. eecs281.project1) and be sure to select **Private**
+3. Do not add any other options for now
+4. Click "Create repository"
+
+This should result in an empty repository on GitHub:
+
