@@ -59,6 +59,8 @@ GitHub is a cloud service that will be a remote host for our git repository. It 
 
 So, we need a private repository on GitHub to place our code in. But those aren't free. Good news: GitHub gives 5 free private repositories to university students. [Make an account](https://github.com/) using your @umich.edu email, then fill out the quick "free plan" request [here](https://education.github.com/discount_requests/new). It may take a day or two to get activated.
 
+Aside: [BitBucket](https://bitbucket.org/) is another git repository hosting service. Although not as popular as GitHub, it has unlimited private repositories. This tutorial assumes you will be using GitHub. However, a BitBucket account is a great place to privately store your projects for the long-run to make room for new projects on GitHub. The site allows you to easily "import" code from your GitHub account in a few clicks.
+
 ## Connecting your local machine to GitHub
 First of all, you will need to have git installed on your local machine. It is available as one of the packages for Cygwin, and can also be installed for Mac or Linux.
 
