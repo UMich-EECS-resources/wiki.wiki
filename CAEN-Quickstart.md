@@ -23,7 +23,7 @@ Thus, to log into CAEN, the command will look like:
 
 If all goes well, you will be prompted for your password (your regular UM password). After you type this in, you will be logged into CAEN remotely. That's all there is to it!
 
-Note: If this is the first time you are logging into CAEN from a particular machine, you may see a message saying "authenticity of host .... can't be established...Are you sure you want to continue connecting?" Just type `yes` to add this CAEN to the list of known hosts.
+Note: If this is the first time you are logging into CAEN from a particular machine, you may see a message saying "authenticity of host .... can't be established...Are you sure you want to continue connecting?" Just type `yes` to add CAEN to the list of known hosts.
 
 #### Tip: Configure SSH to login with less typing
 Typing that long string of username and hostname can get cumbersome. You can configure SSH to log into a remote by specifying a nickname. For example:  
