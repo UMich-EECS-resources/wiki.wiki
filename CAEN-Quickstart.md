@@ -38,3 +38,14 @@ The path to SSH's configuration file is usually `~/.ssh/config`. If it doesn't a
 
 That's it! You can now log in simply by typing `ssh caen`. Use any silly name you like, and you can add more hosts to this list later.
 
+# Transferring Files to CAEN
+If you develop your code on your local machine, you will eventually need to transfer it over to CAEN for testing and autograding. There are many ways of doing this, some better than others.
+
+While using `scp` or MFile will certainly get the job done, they can be very cumbersome. What if the project has many source files? What if you forget one? What if you need to do this over and over again?
+
+Enter git. Git is a "revision control system", and is extraordinarily powerful. [Other pages](https://github.com/UMich-EECS-resources/wiki/wiki/Source-Control) on this wiki cover the basics of git. This tutorial will focus on using git as a convenient way to transfer your files.
+
+Advantages to using git:
+* Convenience - A simple "push" and "pull" is all it takes to transfer all the relevant files for an entire project
+* Code duplication - The workflow suggested in this tutorial will have our code duplicated in 3 places: your local machine, GitHub, and UM CAEN. This basically guarantees that you will have a backup of your code.
+* Organization - Even without using git's advanced features, you can annotate changes to your code with simple "commits"
