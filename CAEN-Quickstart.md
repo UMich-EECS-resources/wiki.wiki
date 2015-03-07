@@ -63,8 +63,10 @@ So, we need a private repository on GitHub to place our code in. But those aren'
 First of all, you will need to have git installed on your local machine. It is available as one of the packages for Cygwin, and can also be installed for Mac or Linux.
 
 Git transfers information to remote machines via SSH, so you will need to create an SSH key for authentication, and tell GitHub about it to create a trusted line of communication. You can do this by following the [tutorial](https://help.github.com/articles/generating-ssh-keys/) on GitHub.
+
 ## Connecting CAEN to GitHub
 CAEN Redhat Linux should already have git installed, so all you have to do is set up the ssh key with GitHub. You can follow the same exact steps as for the local machine setup.
+
 ## Creating a repository for your project
 First, create a blank repository on GitHub for us to push our code to later.
 
@@ -91,5 +93,28 @@ Now git is setup to track main.cpp. The "commit" command takes in a string messa
 
 If you have a preexisting project and would like to add all of its files to the repository, instead of `git add main.cpp` you can type `git add .`
 
+Now your repository page on GitHub.com should show these changes.
 
+Last but not least, you need to "clone" the repository on CAEN. Log into CAEN and navigate to the path where you would like the project code to reside. Once there, type:
 
+`git clone git@github.com:your_GitHub_account_name/eecs280.project1.git`
+
+This single command has copied your entire project over to CAEN! Neat!
+
+## The Workflow
+This is what we have been working towards all along. The simple workflow suggested in this tutorial will help you code and test safely and efficiently. However, it is just a suggestion, and many different workflows are possible.
+
+1. After making some changes to the code on the local machine, add any new files and commit your changes with a nice message:
+
+    Local-Machine$ git add Dealer.cpp
+    Local-Machine$ git commit -am "Implemented shuffle function. Needs testing."
+    Local-Machine$ git push origin master
+
+2. Now that you have committed and pushed the changes, log into CAEN and navigate to the repository to test your code:
+
+    User@caen$ git pull origin master
+    User@caen$ git log
+
+The "log" command is optional, and prints out all past commit messages so you can be sure everything is synced
+
+3. Run your tests on CAEN. If you want to make changes, do them locally and go back to the first step
