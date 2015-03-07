@@ -58,8 +58,8 @@ submit_file: $(SUBMIT_FILE)
 .SUFFIXES:
 ```
 
-### Alternate Version with Automatic Dependency Generation
-#### (Note that this version will not work on the 281 autograder)
+### Alternate Version with Automatic Dependency Generation 
+This version of the Makefile will automatically determine what needs to be recompiled when a file changes. (Note that this version currently will not work on the 281 autograder)
 ```Makefile
 # Switches to a modern C++ compiler on CAEN
 PATH := /usr/um/gcc-4.8.2/bin:$(PATH)
