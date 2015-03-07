@@ -45,6 +45,8 @@ While using `scp` or MFile will certainly get the job done, they can be very cum
 
 Enter git. Git is a "revision control system", and is extraordinarily powerful. [Other pages](https://github.com/UMich-EECS-resources/wiki/wiki/Source-Control) on this wiki cover the basics of git. This tutorial will focus on using git as a convenient way to transfer your files.
 
+**Learning to use Git (even just for the sake of transferring your files) will be well worth your time. You will notice huge gains in efficiency and productivity, especially compared to your peers who don't use it. It can also make development just plain fun! Don't be intimidated by new tools!**
+
 Advantages to using git:
 * Convenience - A simple "push" and "pull" is all it takes to transfer all the relevant files for an entire project
 * Code duplication - The workflow suggested in this tutorial will have our code duplicated in 3 places: your local machine, GitHub, and UM CAEN. This basically guarantees that you will have a backup of your code.
@@ -55,4 +57,9 @@ GitHub is a cloud service that will be a remote host for our git repository. It 
 
 **IMPORTANT! STOP! READ!: GitHub is a tool that must be used responsibly. Any code put on a GitHub account is publicly visible unless you put it in a PRIVATE repository. Submitting any code for an EECS class to a public GitHub repository is almost certainly a violation of the Honor Code. Anyone can see it, and if they copy your code, you are also in violation. The authors of this Wiki are in no way responsible for your actions. You have been warned.**
 
-So, we need a private repository on GitHub to place our code in. But those aren't free. Good news: GitHub gives 5 free private repositories to university students. Make an account using your @umich.edu email, then fill out the quick "free plan" request [here](https://education.github.com/discount_requests/new). It may take a day or two to get activated.
+So, we need a private repository on GitHub to place our code in. But those aren't free. Good news: GitHub gives 5 free private repositories to university students. [Make an account](https://github.com/) using your @umich.edu email, then fill out the quick "free plan" request [here](https://education.github.com/discount_requests/new). It may take a day or two to get activated.
+
+## Connecting your local machine to GitHub
+First of all, you will need to have git installed on your local machine. It is available as one of the packages for Cygwin, and can also be installed for Mac or Linux.
+
+Git transfers information to remote machines via SSH, so you will need to create an SSH key for authentication, and tell GitHub about it to create a trusted line of communication. You can do this by following the [tutorial](https://help.github.com/articles/generating-ssh-keys/) on GitHub.
