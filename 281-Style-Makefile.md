@@ -59,7 +59,7 @@ submit_file: $(SUBMIT_FILE)
 ```
 
 ### Alternate Version with Automatic Dependency Generation
-## (Note that this version will not work on the autograder)
+#### (Note that this version will not work on the autograder)
 ```Makefile
 # Switches to a modern C++ compiler on CAEN
 PATH := /usr/um/gcc-4.8.2/bin:$(PATH)
