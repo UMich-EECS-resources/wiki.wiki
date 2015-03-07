@@ -106,15 +106,18 @@ This is what we have been working towards all along. The simple workflow suggest
 
 1. After making some changes to the code on the local machine, add any new files and commit your changes with a nice message:
 
-    Local-Machine$ git add Dealer.cpp
-    Local-Machine$ git commit -am "Implemented shuffle function. Needs testing."
-    Local-Machine$ git push origin master
+
+        Local-Machine$ git add Dealer.cpp  
+        Local-Machine$ git commit -am "Implemented shuffle function. Needs testing."  
+        Local-Machine$ git push origin master
+
 
 2. Now that you have committed and pushed the changes, log into CAEN and navigate to the repository to test your code:
 
-    User@caen$ git pull origin master
-    User@caen$ git log
-
+        User@caen$ git pull origin master
+        User@caen$ git log
 The "log" command is optional, and prints out all past commit messages so you can be sure everything is synced
 
 3. Run your tests on CAEN. If you want to make changes, do them locally and go back to the first step
+
+Notice how this workflow is one-way. Any changes are made in your local copy of the code. These changes are then "pushed" to GitHub, and then "pulled" from GitHub into CAEN. No changes to the code are made in CAEN. You certainly can commit and push changes from CAEN, but that requires keeping track of updates to prevent conflicts (out of the scope of this tutorial).
