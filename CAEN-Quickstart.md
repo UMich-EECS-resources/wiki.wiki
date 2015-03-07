@@ -41,7 +41,7 @@ That's it! You can now log in simply by typing `ssh caen`. Use any silly name yo
 # Transferring Files to CAEN
 If you develop your code on your local machine, you will eventually need to transfer it over to CAEN for testing and autograding. There are many ways of doing this, some better than others.
 
-While using `scp` or MFile will certainly get the job done, they can be very cumbersome. What if the project has many source files? What if you forget one? What if you need to do this over and over again?
+While using `scp` or MFile will certainly get the job done, they can be very cumbersome. What if the project has many source files? What if you forget one? What if you need to do this over and over again (you will)?
 
 Enter git. Git is a "revision control system", and is extraordinarily powerful. [Other pages](https://github.com/UMich-EECS-resources/wiki/wiki/Source-Control) on this wiki cover the basics of git. This tutorial will focus on using git as a convenient way to transfer your files.
 
