@@ -13,4 +13,4 @@ See: [[Makefiles Outside of Classes|Makefiles Outside of Classes (Makefile Idiom
 * [[Starter Makefile|Sample Makefile]]
 * [[Starter Makefile for Non class Purposes|Starter Makefile for Non class Purposes]]
 * [[281-Style Makefile|281-Style Makefile]]
-* [EECS 381 Starter Makefile](http://www.umich.edu/~eecs381/proj1/project1/starters/Makefile)
+* [381 Starter Makefile (with extensive useful comments)](http://www.umich.edu/~eecs381/proj1/project1/starters/Makefile)
