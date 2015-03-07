@@ -80,7 +80,7 @@ Using a web browser, log into your GitHub account:
 
 This should result in an empty repository on GitHub. The resulting webpage will have instructions for creating a blank repository on your local machine. A summary is below.  
 
-Navigate to the directory of your project. For example, `~\EECS_280\project1\`. Then use the following commands:
+On your local machine, navigate to the directory of your project. For example, `~\EECS_280\project1\`. Then use the following commands:
 
     git init
     git remote add origin git@github.com:your_GitHub_account_name/eecs280.project1.git
