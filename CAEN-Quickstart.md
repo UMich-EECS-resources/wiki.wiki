@@ -49,3 +49,10 @@ Advantages to using git:
 * Convenience - A simple "push" and "pull" is all it takes to transfer all the relevant files for an entire project
 * Code duplication - The workflow suggested in this tutorial will have our code duplicated in 3 places: your local machine, GitHub, and UM CAEN. This basically guarantees that you will have a backup of your code.
 * Organization - Even without using git's advanced features, you can annotate changes to your code with simple "commits"
+
+## Getting a Github Account
+GitHub is a cloud service that will be a remote host for our git repository. It has become an industry standard, and you will use it for your class projects/career eventually, so might as well start now.
+
+**IMPORTANT! STOP! READ!: GitHub is a tool that must be used responsibly. Any code put on a GitHub account is publicly visible unless you put it in a PRIVATE repository. Submitting any code for an EECS class to a public GitHub repository is almost certainly a violation of the Honor Code. Anyone can see it, and if they copy your code, you are also in violation. The authors of this Wiki are in no way responsible for your actions. You have been warned.**
+
+So, we need a private repository on GitHub to place our code in. But those aren't free. Good news: GitHub gives 5 free private repositories to university students. Make an account using your @umich.edu email, then fill out the quick "free plan" request [here](https://education.github.com/discount_requests/new). It may take a day or two to get activated.
