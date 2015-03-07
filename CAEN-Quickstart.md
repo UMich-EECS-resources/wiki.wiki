@@ -3,7 +3,7 @@ The CAEN environment is the standard for most EECS courses at the University. Th
 
 ## Terminals
 You will need some form of SSH client. Below are a few popular options:
-* Macs: SSH is available through the built-in terminal. Type ⌘+space to bring up spotlight, then type "terminal".
+* Mac: SSH is available through the built-in terminal. Type ⌘+space to bring up spotlight, then type "terminal".
 * PC: 
     * [Cygwin](https://cygwin.com/) will give you a Unix-like environment on Windows. SSH is one of the many packages available for it. Highly recommended if you want access to other Unix tools locally.
     * [PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) is another popular client.
