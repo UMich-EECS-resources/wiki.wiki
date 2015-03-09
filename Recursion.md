@@ -332,6 +332,34 @@ If `x != y`, then our algorithm says
 
 This is correct, because `nub(y:zs)` contains no duplicates and no `x`s because we have a sorted list and `x != y`, and therefore the list will contain exactly one copy of `x`, and one copy of everything else because of our inductive hypothesis.
 
+### Removing Duplicates Again
+
+We want to generalize our solution to work for unsorted lists.
+We can always just sort our list, but that is no fun (and slow)!
+No, instead we will be threading some state through our recursive function.
+
+We have the same function, except this time we need to call a helper function to keep track of the elements we've seen.
+
+```cpp
+list* nub(list* head) {
+    return nub_helper(head, std::unordered_set<int>());
+}
+
+list* nub_helper(list* head, std::unordered_set<int>& seen) {
+    if (head == nullptr) {
+        return nullptr;
+    }
+    if (seen.count(head->data)) {
+        return nub_helper(head->next, seen);
+    } else {
+        seen.insert(head->data);
+        head->next = nub_helper(head->next, seen);
+    }
+}
+```
+
+Insert discussion here
+
 # TODO
 
 *   Add more algorithms with linked lists.
