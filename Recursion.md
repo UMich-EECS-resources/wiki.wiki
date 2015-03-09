@@ -3,7 +3,7 @@
 A lot of people have trouble getting into the recursive mindset, if this describes you, no worries, this is quite normal.
 In this tutorial, we will start by exploring recursive algorithms on linked lists and other similar structures, and then move on to more complex structures, like trees.
 
-##  What is recursion?
+##  What is Recursion?
 
 We call a function recursive when it calls itself, for example, the following C++ function is recursive:
 
