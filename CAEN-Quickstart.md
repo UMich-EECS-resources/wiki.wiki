@@ -1,5 +1,7 @@
 # Logging into CAEN remotely
-The CAEN environment is the standard for most EECS courses at the University. There are many physical "boxes" in computer labs, but you can also log into CAEN from any computer with an internet connection. While the "VNC" is one option, it is burdened with laggy connections and unreliability. Using SSH is much faster, reliable, and allows you to be more productive. In other words: **SSH is just plain better**. Learn to use it. You'll be glad you did!
+The CAEN environment is the standard for most EECS courses at the University. There are many physical "boxes" in computer labs, but you can also log into CAEN from any computer with an internet connection. While the "VNC" is one option, it is burdened with laggy connections and unreliability. Using SSH is much faster, reliable, and allows you to be more productive. In other words: **SSH is just plain better**. It will be worth your time to learn to use it. If you use gedit for writing code, then using SSH may present some challenges (you might like to learn emacs or vim).
+
+But why write code on CAEN anyway? Why burden yourself with needing an internet connection? Why limit yourself to the development tools on CAEN? One could argue that a better approach is to develop code locally on your own machine, and then transfer code to CAEN only for testing and autograding. However, now you must devise a way to transfer your files to CAEN, which can be a very annoying problem in itself. The second part of this tutorial, "Transferring Files to CAEN", is meant to address this issue, and presents an approach that makes your development process more organized, efficient, and reliable.
 
 ## Terminals
 You will need some form of SSH client. Below are a few popular options:
