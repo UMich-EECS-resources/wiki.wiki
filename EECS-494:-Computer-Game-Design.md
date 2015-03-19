@@ -49,6 +49,7 @@ EECS 494 has developed a reputation as a high-workload, high-reward course.
 * You want to work in the games industry.
 * You want to work in interactive media or media-rich simulation.
 * You work well with teams, or would like more practice in doing so.
+
 ### Be wary of this course if...
 * You're ambivalent (or worse) about games.
 * You have a busy schedule.
