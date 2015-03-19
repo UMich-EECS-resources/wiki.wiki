@@ -41,3 +41,15 @@ EECS 494 has, in the past if not in the present, expected the following from stu
 * Produce trailers for projects.
 * Record feedback for the projects of classmates. Receive feedback from classmates.
 * Lead formal playtesting sessions of your and other team's projects.
+
+## Should I take this?
+EECS 494 has developed a reputation as a high-workload, high-reward course.
+### Consider this course if...
+* You like games.
+* You want to work in the games industry.
+* You want to work in interactive media or media-rich simulation.
+* You work well with teams, or would like more practice in doing so.
+### Be wary of this course if...
+* You're ambivalent (or worse) about games.
+* You have a busy schedule.
+* Mildly subjective grading criteria scares you.
