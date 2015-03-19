@@ -1,5 +1,5 @@
 # EECS 494: Computer Game Design
-EECS 494 is an upper-level elective typically chosen as an MDE-fulfilling course by a senior in Computer Science. The course provides an introduction to the design and implementation of videogames, emphasizing rapid prototyping with an agile production methodology. EECS 494 is taught by Jeremy Gibson as of W15.
+EECS 494 is an upper-level elective typically chosen as an MDE-fulfilling course by a senior in Computer Science. The course provides an introduction to the design and implementation of videogames, emphasizing rapid prototyping with an agile production methodology. EECS 494 is taught by Jeremy Gibson as of W15. The course textbook is _Introduction to Game Design, Prototyping, and Development_ by Jeremy Gibson.
 
 ## Topics Encountered
 EECS 494 attempts to provide students with two categories of knowledge. One, game design-- the ability to analyze and critique the ruleset of an interactive experience, and two, game implementation-- the ability to implement with a team a digital game to be played by an audience at a bi-annual showcase. The course also discusses the games industry, its nature, and how a student may "break in".
@@ -26,3 +26,18 @@ EECS 494 attempts to provide students with two categories of knowledge. One, gam
 * Game Education
 * Getting into the Industry
 * Conferences (GDC, IndieCade)
+
+## Expectations
+EECS 494 has, in the past if not in the present, expected the following from students.
+* Weekly Readings of a course Textbook.
+* Implementations of tutorials from the course textbook.
+* Recreation of a classic video game (NES era) using the Unity Game Engine.
+* Rapid Prototype production (2 prototypes due in 2 weeks).
+* Weekly presentation and exhibition of game projects in front of class.
+* Maintenance, usage, and discussion of burndown charts (of the Agile methodology).
+* Short papers (1-2 pages) serving as project postmortems and prior-art research.
+* Optional partitipation in Wolverine Soft game jams (occasionally for extra credit).
+* A multi-month project in teams of 4, to be demoed at an end-of-semester exhibition for the entire community.
+* Produce trailers for projects.
+* Record feedback for the projects of classmates. Receive feedback from classmates.
+* Lead formal playtesting sessions of your and other team's projects.
