@@ -25,7 +25,7 @@ Not familiar with Github Markdown syntax? Learn more [here](https://help.github.
 * [[Writing Maintainable Code|Writing Maintainable Code]]
 * [[C++ Resources|Cpp Resources]]
 * [[Developing for Mobile|Developing for Mobile]]
-* [[Developing for Web|Developing for Web]]
+* [[Web Development|Web Development]]
 
 TODO: Organize this differently
 
