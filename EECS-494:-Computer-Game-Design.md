@@ -54,3 +54,15 @@ EECS 494 has developed a reputation as a high-workload, high-reward course.
 * You're ambivalent (or worse) about games.
 * You have a busy schedule.
 * Mildly subjective grading criteria scares you.
+* You like to receive grades in a timely manner.
+
+## Tips
+### General
+* Join [Wolverine Soft](www.wolverinesoft.org) and partake in their Unity tutorials.
+* Spend a day walking through several example game projects in the course textbook.
+
+### Team projects
+* Establish consistent, weekly, in-person meeting times immediately.
+* Be honest about the state of your project ("The controls are pretty unintuitive").
+* Cast all criticism on the team, and not the individual. ("**We** messed up that presentation-- how can we improve?").
+* Discuss individual responsibilities and progress. Talk honestly and openly about time-committment.
