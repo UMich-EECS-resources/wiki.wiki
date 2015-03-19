@@ -58,7 +58,7 @@ EECS 494 has developed a reputation as a high-workload, high-reward course.
 
 ## Tips
 ### General
-* Join [Wolverine Soft](www.wolverinesoft.org) and partake in their Unity tutorials.
+* Join [Wolverine Soft](http://www.wolverinesoft.org) and partake in their Unity tutorials.
 * Spend a day walking through several example game projects in the course textbook.
 
 ### Team projects
