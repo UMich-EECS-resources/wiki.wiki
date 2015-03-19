@@ -13,6 +13,7 @@ EECS 494 attempts to provide students with two categories of knowledge. One, gam
 * The Mathematics of Game-Balance
 * Puzzle Design
 * Guiding the Player
+* General experience design (The design of Disney Land)
 
 ### Game Implementation
 * The Unity 3D Game Engine
