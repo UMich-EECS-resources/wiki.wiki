@@ -66,3 +66,4 @@ EECS 494 has developed a reputation as a high-workload, high-reward course.
 * Be honest about the state of your project ("The controls are pretty unintuitive").
 * Cast all criticism on the team, and not the individual. ("**We** messed up that presentation-- how can we improve?").
 * Discuss individual responsibilities and progress. Talk honestly and openly about time-committment.
+* Devote a chunk of time to testing pre-presentation.
