@@ -1,0 +1,1 @@
+TO DO: Work on this. People ask questions about a lot of classes. Talk about each of the important eecs classes. Below one can talk about important flex techs. Would be good if alternatives between classes had a star rating. Will update this as soon as I think of a design.
