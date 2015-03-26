@@ -13,6 +13,8 @@ EECS 381 has some of the best resources ever created for C++
 
 ### Understanding C++
 * [Herb Sutter's "Guru of the Week" blog](http://herbsutter.com/gotw/) - best practices in C++
+* [Effective Modern C++ by Scott Meyers](http://www.amazon.com/Effective-Modern-Specific-Ways-Improve-ebook/dp/B00PGCMGDQ)
+* [C++ Coding Standards: 101 Coding Rules, Guidelines, and Best Practices](http://www.amazon.com/Coding-Standards-Rules-Guidelines-Practices/dp/0321113586) - Old but relevant
 
 ### Official C++
 * [isocpp.org](http://isocpp.org)
