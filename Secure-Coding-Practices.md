@@ -4,7 +4,7 @@ EECS 388 is not a required class. A lot of people graduate without knowing secur
 
 # Tips
 * Using web frameworks that do stuff for you
-* Use TLS instead of SSL
+* Use TLS
 * Data sanitization
 * Code-Data treatment
 * Prepared statements
