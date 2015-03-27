@@ -10,6 +10,10 @@ EECS 388 is not a required class. A lot of people graduate without knowing secur
 * Prepared statements
 * Binding Sessions to IP's
 * Principle of least privilege
+* XSS, SQL injection
+* Links to Owasp
+* FTP vs SFTP
+* HTTP vs HTTPS
 * Basic models of authentication, and explaining problems with them
 * Don't use C (Go more about bad C practices)
 
