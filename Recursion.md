@@ -300,7 +300,7 @@ list* nub(list* head) {
         return head;
     }
 
-    if (head == head->next) {
+    if (head->data == head->next->data) {
         list* rest = head->next;
         delete head;
         return nub(rest);
